@@ -53,7 +53,7 @@
     "id": "spot_1795256814975_4f5rgc",
     "name": "Pizza Slice",
     "address": "Pizza Slice, 3, 猿楽町, 渋谷区, 東京, 150-0033, 日本",
-    "source": "【美食东京】ygarshy推荐（墨西哥辣椒披萨）；ygarshy东京最爱的景色",
+    "source": "【ygarshy推荐】墨西哥辣椒披萨；ygarshy东京最爱的景色",
     "lat": 35.65353500381542,
     "lng": 139.70514827481378,
     "pref": "東京都",
@@ -786,6 +786,18 @@
     "lng": 130.35111713488908,
     "pref": "福岡県",
     "category": "other",
+    "color": "",
+    "photos": []
+  },
+  {
+    "id": "spot_1796919162874_jvwuxk",
+    "name": "26号くるりんカレー",
+    "address": "142-0053, 八潮, 品川区, 東京, 日本",
+    "source": "【shinoda推荐】咖喱店",
+    "lat": 35.613746657849546,
+    "lng": 139.71110601375756,
+    "pref": "東京都",
+    "category": "food",
     "color": "",
     "photos": []
   }
